@@ -10,7 +10,7 @@ Keep the original pixels and move existing HUD elements (magic, item box, rupees
 
 ## Development
 
-- Windows, .NET 9 SDK, and Triforge installed and launched at least once with your own legally obtained game data.
+- Windows, .NET 9 SDK or newer (target framework remains net9.0), and Triforge installed and launched at least once with your own legally obtained game data.
 - Install the official mod template if desired (not required: this repository includes its official build targets and setup script).
 - From the repository root: `dotnet build src/TriforgeLargeHUD/TriforgeLargeHUD.csproj`.
 - First build prompts for the installation folder containing `Triforge.exe`. Alternatively add `-p:TriforgeGame=PATH_TO_GAME_DIRECTORY`.
