@@ -1,0 +1,54 @@
+# Triforge's official ModKit local game copy and generated mod directories
+**/.triforge/
+**/Game/
+**/Mods/
+**/Assets/zelda3_assets.dat
+
+# ROMs / game data / save files (never commit)
+*.sfc
+*.smc
+*.fig
+*.swc
+*.zip
+*.7z
+*.rar
+*.tfmod
+*.sav
+*.srm
+*.state
+*.state[0-9]
+zelda3_assets.dat
+
+# .NET build outputs
+**/bin/
+**/obj/
+**/publish/
+**/TestResults/
+*.user
+*.suo
+*.pdb
+*.dll
+*.exe
+*.cache
+
+# IDE / machine-specific
+.vs/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.DotSettings.user
+.DS_Store
+Thumbs.db
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pfx
+*.snk
+*.key
+*.pem
+secrets.json
+
+# Locally generated dev launch settings
+**/Properties/launchSettings.json
